@@ -1,0 +1,9 @@
+{
+  "name": "chapitre-engine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main-engine.ts",
+    "test": "node --test"
+  }
+}

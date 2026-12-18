@@ -1,0 +1,19 @@
+# 18/12/2026 ; 2.1.333 (Claude Code) ; modèle : par défaut de l'abonnement ; commande : ENGINE=subscription node main-engine.ts (les appels 1 à 3 de la partie 1 sont de vrais appels : le script simulé n'est pas rejoué)
+# Sortie raccourcie : 3 premières lignes de chaque réponse ; le reste est inchangé.
+# Le TWR
+
+**TWR** a plusieurs sens. Le plus courant est le **Time-Weighted Return** (rendement pondéré par le temps), en finance. J'indique aussi l'autre sens fréquent, en aérospatiale.
+[... 49 lignes coupées ...]
+# Le TWR
+
+Le sigle a plusieurs sens. Les deux plus courants sont :
+[... 37 lignes coupées ...]
+ENGINE=mistral
+  -> Error : ENGINE inconnu : mistral
+CLAUDE_BIN=claude-n-existe-pas
+  -> Error : claude introuvable : spawn claude-n-existe-pas ENOENT
+CLAUDE_BIN=node
+  -> Error : réponse illisible : 
+api sans npm install @anthropic-ai/sdk
+  -> ERR_MODULE_NOT_FOUND : Cannot find package '@anthropic-ai/sdk'
+# durée totale : 50 s

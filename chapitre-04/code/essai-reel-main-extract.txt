@@ -1,0 +1,7 @@
+18/12/2026 ; claude 2.1.333 (Claude Code) ; modèle non indiqué par la sortie de claude -p (défaut de l'abonnement) ; commande : ENGINE=subscription node main-extract.ts (sortie du 1er essai ; le 2e essai a donné la même chose)
+{
+  isin: 'FR0000120271',
+  quantity: 120,
+  price: 61.42,
+  evidence: 'Nous avons exécuté votre ordre : ACHAT 120 TOTALENERGIES FR0000120271 au cours de 61,42 EUR.'
+}

@@ -1,0 +1,9 @@
+{
+  "name": "chapitre-appel-unique",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main-call.ts",
+    "test": "node --test"
+  }
+}

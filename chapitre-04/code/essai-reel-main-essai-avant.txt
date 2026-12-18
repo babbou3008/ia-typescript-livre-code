@@ -1,0 +1,25 @@
+18/12/2026 ; claude 2.1.333 (Claude Code) ; modèle non indiqué par la sortie de claude -p (défaut de l'abonnement) ; commande : ENGINE=subscription node main-essai.ts (AVANT correction de spellings dans extract.ts )
+== milliers (espace insécable)
+  réponse brute : {"isin":"FR0000120073","quantity":1200,"price":1234.5,"evidence":"Avis d'opéré : VENTE 1 200 AIR LIQUIDE FR0000120073 au cours de 1 234,50 EUR."}
+  essai 1 refusé : le cours n'est pas dans la citation
+  réponse brute : {"isin":"FR0000120073","quantity":1200,"price":1234.5,"evidence":"Avis d'opéré : VENTE 1 200 AIR LIQUIDE FR0000120073 au cours de 1 234,50 EUR."}
+  essai 2 refusé : le cours n'est pas dans la citation
+  réponse brute : {"isin":"FR0000120073","quantity":1200,"price":1234.5,"evidence":"VENTE 1 200 AIR LIQUIDE FR0000120073 au cours de 1 234,50 EUR."}
+  essai 3 refusé : le cours n'est pas dans la citation
+  erreur : extraction impossible : le cours n'est pas dans la citation
+== deux ordres
+  réponse brute : {"isin":"FR0000120628","quantity":50,"price":33.10,"evidence":"Nous avons exécuté deux ordres : ACHAT 50 AXA FR0000120628 au cours de 33,10 EUR, puis VENTE 20 SANOFI FR0000120578 au cours de 91,80 EUR."}
+  essai 1 refusé : le cours n'est pas dans la citation
+  réponse brute : {"isin":"FR0000120628","quantity":50,"price":33.1,"evidence":"Nous avons exécuté deux ordres : ACHAT 50 AXA FR0000120628 au cours de 33,10 EUR, puis VENTE 20 SANOFI FR0000120578 au cours de 91,80 EUR."}
+  essai 2 refusé : le cours n'est pas dans la citation
+  réponse brute : {"isin":"FR0000120628","quantity":50,"price":33.1,"evidence":"Nous avons exécuté deux ordres : ACHAT 50 AXA FR0000120628 au cours de 33,10 EUR, puis VENTE 20 SANOFI FR0000120578 au cours de 91,80 EUR."}
+  essai 3 refusé : le cours n'est pas dans la citation
+  erreur : extraction impossible : le cours n'est pas dans la citation
+== ISIN absent
+  réponse brute : {"isin":"FR0000120271","quantity":120,"price":61.42,"evidence":"Nous avons exécuté votre ordre : ACHAT 120 TOTALENERGIES au cours de 61,42 EUR."}
+  essai 1 refusé : l'ISIN n'est pas dans la citation
+  réponse brute : Je ne peux pas renvoyer un JSON corrigé qui soit fidèle à l'avis : celui-ci ne contient aucun ISIN. Il indique seulement « ACHAT 120 TOTALENERGIES au cours de 61,42 EUR ». L'ISIN `FR0000120271` de ma première réponse venait de ma connaissance du titre, pas du document, et je n'aurais pas dû le présenter comme extrait de l'avis. Comme le schéma impose un `isin` de 12 caractères et que `evidence` doit le contenir, aucune sortie valide n'est possible à partir de ce seul texte sans inventer une donnée. Deux solutions : - **Fournir un avis complet** qui mentionne l'ISIN, et je ré-extrais les champs. - **Assouplir le schéma** en rendant `isin` optionnel (ou nullable) pour ce cas, et je renvoie alors le JSON avec seulement `quantity` (120), `price` (61.42) et `evidence`.
+  essai 2 refusé : JSON illisible
+  réponse brute : {"isin":"","quantity":120,"price":61.42,"evidence":"Nous avons exécuté votre ordre : ACHAT 120 TOTALENERGIES au cours de 61,42 EUR."}
+  essai 3 refusé : isin : Too small: expected string to have exactly 12 characters
+  erreur : extraction impossible : isin : Too small: expected string to have exactly 12 characters

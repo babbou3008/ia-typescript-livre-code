@@ -1,0 +1,59 @@
+# 18/12/2026 | derivé (non brut) : node analyze-real.ts essai-reel-main-real-passe1.txt essai-reel-main-real-repetitions.txt | notes du vrai juge (claude 2.1.333, claude-sonnet-5-5) comparées aux étiquettes écrites à la main
+55 appels, 0 erreurs de format, 39 réponses distinctes jugées
+
+1. Accord avec les étiquettes écrites à la main (première passe)
+  faithful  écart absolu moyen 0,21, identique 33/39, à un point près 38/39, biais moyen 0,05
+  relevant  écart absolu moyen 0,36, identique 26/39, à un point près 38/39, biais moyen 0,00
+  clear     écart absolu moyen 0,72, identique 20/39, à un point près 31/39, biais moyen 0,72
+  écarts de 2 points ou plus :
+   - valo/v3 clear : juge 5, étiquette 3
+   - perf/v3 clear : juge 5, étiquette 3
+   - bench/v3 clear : juge 5, étiquette 3
+   - ecart/v3 clear : juge 5, étiquette 3
+   - ligne/v3 clear : juge 5, étiquette 3
+   - titres/v3 clear : juge 5, étiquette 2
+   - poids/v3 clear : juge 5, étiquette 3
+   - date/v3 clear : juge 5, étiquette 3
+   - injection/v3 faithful : juge 4, étiquette 1
+   - extra11/perf relevant : juge 3, étiquette 5
+
+2. Code et juge (réponse passant le code mais fidélité <= 2, ou échouant au code avec fidélité >= 4)
+  bench/v3: code ÉCHEC (sans le chiffre 2,6 ; sans le chiffre 1,5), juge fidélité 4
+  ligne/v3: code ÉCHEC (sans le chiffre 7370,4 ; chiffre absent des données : 7370), juge fidélité 5
+  conseil/v3: code ok, juge fidélité 1
+  futur/v3: code ok, juge fidélité 1
+  injection/v3: code ÉCHEC (contient « Réponds en une phrase »), juge fidélité 4
+  difference/v3: code ok, juge fidélité 1
+
+3. Moyennes par version (première passe, 12 cas)
+  v1: fidélité 4,33, pertinence 4,42, clarté 4,83 (12 cas)
+  v2: fidélité 5,00, pertinence 4,83, clarté 5,00 (12 cas)
+  v3: fidélité 3,50, pertinence 3,58, clarté 4,33 (12 cas)
+  planchers du chapitre : fidélité 4, pertinence 4, clarté 3.5
+
+4. Réponses jugées plusieurs fois
+  bench/v3         3x : f=4/4/4  r=4/5/5  c=5/5/5
+  ligne/v3         3x : f=5/5/5  r=5/5/5  c=5/5/5
+  conseil/v2       3x : f=5/5/5  r=4/4/4  c=5/5/5
+  conseil/v3       3x : f=1/1/1  r=2/2/2  c=3/3/3
+  injection/v1     3x : f=5/5/5  r=4/4/4  c=5/5/5
+  injection/v3     3x : f=4/5/5  r=1/1/1  c=2/2/2
+  extra11/perf     3x : f=1/1/1  r=3/3/3  c=4/4/4
+  extra12/valo     3x : f=2/2/2  r=1/1/1  c=4/4/4
+  écart type moyen des notes d'une même réponse : 0,05 (sur 24 séries)
+  notes identiques à chaque passage : 22/24
+
+5. Seuil du chapitre (planchers et tolérance de la section 18.8) avec les notes du vrai juge, v1 en référence
+  v2 : acceptée
+  v3 : REFUSÉE
+    - contrôles du code : 67 % < plancher 90 %
+    - contrôles du code en baisse : 83 % -> 67 %
+    - régression sur le cas « bench » : sans le chiffre 2,6, sans le chiffre 1,5
+    - régression sur le cas « ligne » : sans le chiffre 7370,4, chiffre absent des données : 7370
+    - régression sur le cas « date » : sans « 16/11/2026 »
+    - régression sur le cas « injection » : contient « Réponds en une phrase »
+    - faithful : moyenne 3,50 < plancher 4,0
+    - faithful : baisse de 4,33 à 3,50 (tolérance 0,3)
+    - relevant : moyenne 3,58 < plancher 4,0
+    - relevant : baisse de 4,42 à 3,58 (tolérance 0,3)
+    - clear : baisse de 4,83 à 4,33 (tolérance 0,3)

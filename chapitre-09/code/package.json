@@ -1,0 +1,7 @@
+{
+  "name": "chapitre-09",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "dependencies": { "zod": "^4.6.7" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "chapitre-flux",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main-stream.ts",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0"
+  }
+}

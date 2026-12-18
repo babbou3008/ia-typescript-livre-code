@@ -1,0 +1,19 @@
+{
+  "name": "chapitre-couts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main-costs.ts",
+    "typecheck": "tsc",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "decimal.js": "^10.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^7.0.2"
+  }
+}

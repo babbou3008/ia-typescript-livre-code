@@ -1,0 +1,23 @@
+Date : 2026-12-18 | claude --version : 2.1.333 (Claude Code) | modèle : celui par défaut de l'abonnement (non relevé) | dossier jetable, serveur ajouté par : claude mcp add --scope local prices -- node .../stdio-server.ts
+(Sortie JSON de claude -p raccourcie : on ne garde que les champs result, num_turns, duration_ms, total_cost_usd, is_error ; le reste est du détail d'usage. Texte des champs non modifié.)
+
+(Commande 1 omise ici : même question que la commande 3, résultat équivalent, 3 tours, 10 s.)
+
+Commande 2 : claude -p "Donne-moi le cours de l'ISIN FR0000000000 avec l'outil de prix, et dis-moi ce que l'outil a répondu." --allowedTools mcp__prices__get_price --output-format json
+{
+ "result": "L'outil de prix n'a pas renvoyé de cours pour FR0000000000. Il a répondu par une erreur :\n\n> ISIN inconnu : FR0000000000. Lisez la ressource prices://list pour les codes disponibles\n\nCet ISIN n'existe pas dans la base de l'outil. Il ne fournit que des données fictives, avec un cours de clôture au 20 novembre 2026. Je n'ai donc aucun prix à vous donner.\n\nL'erreur indique que la liste des ISIN disponibles se trouve dans la ressource `prices://list`. Je peux la lire et réessayer avec un code valide, ou avec un ISIN que vous me donnez.",
+ "num_turns": 3,
+ "duration_ms": 12531,
+ "total_cost_usd": 0.1800697,
+ "is_error": false
+}
+
+Commande 3 : même question que la commande 1, avec --output-format stream-json --verbose ; on ne garde que le modèle, l'état du serveur à l'initialisation et les blocs tool_use / tool_result.
+init : modèle=claude-sonnet-5-5, serveur prices : pending
+tool_use : ToolSearch {"query": "prices", "max_results": 10}
+tool_result : [{"type": "tool_reference", "tool_name": "mcp__prices__get_price"}]
+tool_use : mcp__prices__get_price {"isin": "FR0000120271"}
+tool_result : [{"type": "text", "text": "{\"isin\":\"FR0000120271\",\"name\":\"TotalEnergies\",\"price\":\"61.42\"}"}]
+texte : D'après l'outil de prix, TotalEnergies (ISIN FR0000120271) cote **61,42**. L'outil ne précise pas la devise, mais il s'agit probablement d'euros.
+
+L'outil indique que ses données sont fictives et qu'il s'agit du cours de clôture du 20 novembre 2026. Ce n'est donc pas un cours de marché actuel.

@@ -1,0 +1,23 @@
+18/12/2026 | claude --version : 2.1.333 (Claude Code), SDK @anthropic-ai/claude-agent-sdk 0.3.351 (Claude Code 2.1.351 embarqué) | modèle non relevé | abonnement, sans clé d'API | Node 26.13.1 | node watch.ts (depuis chapitre-13/code)
+
+--- lancement 1 (garde d'origine)
+[Premier lancement, avant l'ajout de l'indice dans le message de refus du garde. Texte recopié de la sortie du terminal ; la ligne de durée du terminal est omise.]
+Je n'ai pas pu lister `./publications`. Le hook PreToolUse a refusé mon appel à Glob avec le message « Lecture refusée : aucun chemin lisible ». Je n'ai donc ni lancé le sous-agent `reader` ni écrit `out/synthese.md`.
+
+Je n'ai pas essayé de contourner ce refus avec Bash ou PowerShell. Le hook semble être une règle volontaire, et je ne veux pas la détourner.
+
+Pour avancer, il y a deux possibilités :
+- **Autoriser la lecture** de `./publications` dans la configuration du hook ou les permissions. Je relance ensuite la tâche.
+- **M'indiquer les chemins** des fichiers à lire, si certains sont autorisés.
+
+Dites-moi laquelle vous préférez, ou si je peux lister le dossier avec un autre outil.
+coût estimé : 0.2284 $, refus : Glob
+
+--- lancement 2 (garde avec indice, node watch.ts)
+J'ai écrit `out/synthese.md`. Le dossier `./publications` contient deux fichiers, que j'ai fait lire chacun par le sous-agent reader.
+
+- **a.md :** Règlement X. Les gérants déclarent leurs frais avant le 31 mars, sans année précisée.
+- **b.md :** Règlement Y. Il faut publier le rapport annuel avant le 30 juin.
+
+Le fichier b.md ne contient qu'une seule ligne, donc le résumé en trois lignes du sous-agent reprend la même information en trois points.
+coût estimé : 0.1485 $, refus : Glob

@@ -1,0 +1,39 @@
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle : claude-sonnet-5-5 (d'après modelUsage) ; serveur : claude mcp add --scope local portfolio -- node stdio.ts ; client : node essai-claude.ts "/mcp__portfolio__analyse_portfolio 3f1c2a7e-1b2c-4d5e-8f90-123456789abc" (le prompt MCP du serveur, lancé une fois)
+[appel] ToolSearch {"query":"portfolio analyse_portfolio","max_results":5}
+[résultat] [{"type":"tool_reference","tool_name":"mcp__portfolio__get_allocation"},{"type":"tool_reference","tool_name":"mcp__portfolio__get_performance"},{"type":"tool_re…
+[appel] mcp__portfolio__get_valuation {"portfolio_id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","date":"2026-12-18"}
+[appel] mcp__portfolio__get_allocation {"portfolio_id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","date":"2026-12-18"}
+[résultat (erreur)] Erreur : Aucun cours pour FR0000120271 au 2026-12-18
+[résultat (erreur)] Erreur : Aucun cours pour FR0000120271 au 2026-12-18
+[appel] mcp__portfolio__get_performance {"portfolio_id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","from":"2026-01-01","to":"2026-12-18"}
+[résultat] [{"type":"text","text":"{\"from\":\"2026-11-16\",\"to\":\"2026-11-20\",\"days\":5,\"twr\":\"0.025091\",\"benchmark_twr\":\"0.010000\",\"max_drawdown\":\"-0.0234…
+[appel] mcp__portfolio__get_valuation {"portfolio_id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","date":"2026-11-20"}
+[appel] mcp__portfolio__get_allocation {"portfolio_id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","date":"2026-11-20"}
+[résultat] [{"type":"text","text":"{\"date\":\"2026-11-20\",\"total_eur\":\"10747.00\",\"cash_eur\":\"1000.00\",\"lines\":[{\"isin\":\"FR0000120271\",\"quantity\":\"100\",…
+[résultat] [{"type":"text","text":"{\"date\":\"2026-11-20\",\"total_eur\":\"10747.00\",\"by_line\":[{\"label\":\"TotalEnergies\",\"value_eur\":\"6142.00\",\"weight\":\"0.5…
+[réponse] Les chiffres ci-dessous sont au **20/11/2026**, pas au 18/12. Aucun cours n'existe pour FR0000120271 (TotalEnergies) le 18/12, donc la valorisation et la répartition échouent à cette date.
+
+**Valorisation (20/11/2026) : 10 747 € au total**
+
+| Ligne | Quantité | Cours | Valeur | Poids |
+|---|---|---|---|---|
+| TotalEnergies (FR0000120271) | 100 | 61,42 € | 6 142 € | 57,2 % |
+| BNP Paribas (FR0000131104) | 50 | 72,10 € | 3 605 € | 33,5 % |
+| Trésorerie | | | 1 000 € | 9,3 % |
+
+**Performance du 16 au 20/11/2026 (5 jours)**
+- Le portefeuille fait +2,51 % (TWR), contre +1,00 % pour l'indice de référence.
+- Le max drawdown est de -2,35 %.
+
+**Ce que ça montre**
+- **Concentration :** deux actions seulement et 90,7 % du portefeuille en actions. TotalEnergies pèse à elle seule plus de 57 %, ce qui expose fortement au secteur énergie.
+- **Liquidité :** la trésorerie de 9,3 % laisse un peu de marge.
+- **Surperformance :** +1,5 point d'avance sur l'indice, mais sur 5 jours seulement. Ce n'est pas significatif.
+
+**Limites**
+- L'identifiant que j'ai reçu n'était accompagné d'aucune date ni période. J'ai demandé la performance du 01/01 au 18/12/2026, et l'outil a renvoyé du 16 au 20/11. Je ne sais pas pourquoi.
+- Je n'ai donc pas de rendement annuel fiable.
+- Il faut sans doute compléter les cours manquants après le 20/11, au moins celui de TotalEnergies, pour avoir une analyse à jour.
+
+Si vous voulez une autre période ou une autre date, dites-le-moi et je relance.
+[résumé] tours=7 refus=[] modèles=claude-sonnet-5-5

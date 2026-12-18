@@ -1,0 +1,7 @@
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription ONLY=5 node main-reel.ts
+
+=== Quelle est la capitale de l'Australie ?
+  Run 1 : accepté, 0 appel(s) (modèle non appelé)
+    -> Je ne trouve pas cette information dans vos documents.
+
+Bilan : 1 acceptées (0 au premier appel, dont 1 « introuvable »), 0 abandonnées, 0 essais refusés, 0 appels au modèle

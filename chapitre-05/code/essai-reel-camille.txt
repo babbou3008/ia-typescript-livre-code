@@ -1,0 +1,7 @@
+18/12/2026 ; claude 2.1.333 (Claude Code) ; modèle non indiqué par claude -p ; commande : ENGINE=subscription node camille.ts
+> Je m'appelle Camille et j'ai un PEA.
+Bonjour Camille ! Un PEA est une excellente enveloppe pour investir en actions européennes avec une fiscalité avantageuse après 5 ans de détention (exonération d'impôt sur les gains, hors prélèvements sociaux de 17,2 %). Souhaitez-vous de l'aide pour choisir vos placements, optimiser vos versements ou comprendre les règles de retrait ?
+> Explique le TWR en une phrase.
+Le TWR (Time-Weighted Return, ou rendement pondéré dans le temps) mesure la performance pure de ton portefeuille en neutralisant l'effet de tes versements et retraits, ce qui permet de le comparer équitablement à un indice ou à un autre placement. Pour ton PEA, c'est donc le bon indicateur pour juger la qualité de tes choix d'investissement, indépendamment du moment où tu as ajouté de l'argent.
+> Comment je m'appelle ?
+Tu t'appelles Camille. Si tu veux, on peut continuer sur ton PEA, par exemple pour voir comment calculer ton TWR.

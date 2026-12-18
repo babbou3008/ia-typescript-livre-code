@@ -1,0 +1,21 @@
+Date : 2026-12-18 | claude --version : 2.1.333 (Claude Code) | Agent SDK 0.3.351 | modèle : défaut de l'abonnement (non relevé) | commande : node sdk-advanced.ts < /dev/null (aucune clé d'API ; aucune réponse humaine fournie) | second lancement, avec hook déclaré onFailure "block" et le coût affiché après chaque tour ; sortie brute, avec la sortie de time
+
+  [journal] allow  mcp__funds__get_fee
+  [journal] outil  mcp__funds__get_fee (96 ms)
+Les frais annuels du fonds ACT-01 sont de **1,2 %**.
+  [coût] 0.5710 $
+  [journal] allow  mcp__funds__compute_fee
+  [journal] outil  mcp__funds__compute_fee (46 ms)
+Pour un placement de 10 000 €, les frais annuels du fonds ACT-01 sont de **120,00 €**. Cela correspond bien au taux de 1,2 %.
+  [coût] 0.6021 $
+  [journal] outil  StructuredOutput (7 ms)
+{
+  code: 'ACT-01',
+  fee_percent: '1.2',
+  comment: 'Le fonds ACT-01 prélève 1,2 % de frais annuels, soit 120 € par an pour un placement de 10 000 €.'
+}
+coût (total_cost_usd) du tour 3 : 1.1782 $ ; commentaires enregistrés : 0
+
+real	0m53.143s
+user	0m0.077s
+sys	0m0.249s

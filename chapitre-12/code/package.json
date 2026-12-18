@@ -1,0 +1,12 @@
+{
+  "name": "chapitre-equipe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main-team.ts",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}

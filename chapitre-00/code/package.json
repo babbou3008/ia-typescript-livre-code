@@ -1,0 +1,9 @@
+{
+  "name": "chapitre-avant-de-commencer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node doctor.ts",
+    "test": "node --test"
+  }
+}

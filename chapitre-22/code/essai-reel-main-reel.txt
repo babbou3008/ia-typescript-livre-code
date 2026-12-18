@@ -1,0 +1,6 @@
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription node main-reel.ts
+POST evt-reel-1 -> 202 {"id":"job1","status":"queued"}
+POST evt-reel-2 -> 202 {"id":"job2","status":"queued"}
+job1 {"id":"job1","status":"done","attempts":1,"result":"120 titres FR0000120271 valent 7 370,40 (120 × 61,42)."}
+job2 {"id":"job2","status":"done","attempts":1,"result":"120 titres FR0000120271 valent 7 370,40 (au cours de 61,42 par titre)."}
+appels au modèle : 6 ; durée totale : 45.7 s

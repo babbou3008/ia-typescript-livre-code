@@ -1,0 +1,8 @@
+# 18/12/2026 | claude 2.1.333 (Claude Code) | modèle claude-sonnet-5-5 | node main-real.ts (appels séquentiels via claude -p, mêmes options que commun/engine.ts)
+cas | caractères envoyés | estimation (car./4) | jetons d'entrée rapportés (entrée + cache créé + cache lu) | sortie
+base (aucun texte) | 43 | 11 | 896 | 4
+base, 2e essai | 43 | 11 | 896 | 4
+prose française 1 000 car. | 1044 | 261 | 1347 | 4
+prose française 4 000 car. | 4044 | 1011 | 2600 | 4
+JSON 4 000 car. | 2999 | 750 | 2516 | 4
+nombres 4 000 car. | 4043 | 1011 | 3294 | 4

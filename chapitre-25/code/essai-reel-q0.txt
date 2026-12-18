@@ -1,0 +1,11 @@
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription ONLY=0 node main-reel.ts
+
+=== Que dit la note sur les dividendes ?
+  Run 1 : accepté, 1 appel(s)
+    -> Selon la note, les dividendes restent couverts par les flux de trésorerie [note-demo-energie.md]. Les grandes compagnies du secteur maintiennent leur dividende [note-demo-energie.md]. Leur taux de distribution reste inférieur à 50 % des flux de trésorerie disponibles, ce qui laisse une marge de sécurité [note-demo-energie.md].
+  Run 2 : accepté, 1 appel(s)
+    -> La note indique que les grandes compagnies du secteur maintiennent leur dividende [note-demo-energie.md]. Le taux de distribution reste inférieur à 50 % des flux de trésorerie disponibles, ce qui laisse une marge de sécurité [note-demo-energie.md]. Dans la synthèse, elle précise aussi que les dividendes restent couverts par les flux de trésorerie [note-demo-energie.md].
+  Run 3 : accepté, 1 appel(s)
+    -> La note indique que les grandes compagnies du secteur maintiennent leur dividende [note-demo-energie.md]. Le taux de distribution reste inférieur à 50 % des flux de trésorerie disponibles, ce qui laisse une marge de sécurité [note-demo-energie.md]. Plus largement, la synthèse précise que les dividendes restent couverts par les flux de trésorerie [note-demo-energie.md].
+
+Bilan : 3 acceptées (3 au premier appel, dont 0 « introuvable »), 0 abandonnées, 0 essais refusés, 3 appels au modèle

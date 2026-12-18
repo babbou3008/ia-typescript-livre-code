@@ -1,0 +1,25 @@
+2026-12-18 | claude 2.1.333 (Claude Code) | modèle : claude-sonnet-5-5 (d'après modelUsage) | serveur : claude mcp add --scope local portfolio -- node stdio.ts ; client : node essai-claude.ts "<question>" [--no-allow], sortie reformatée par ce script (flux stream-json de claude -p) | extrait : sections 2 à 4, lignes ToolSearch coupées (fichier complet : essai-reel-client-claude.txt)
+### 2 erreur métier (date sans cours)
+[appel] mcp__portfolio__list_portfolios {}
+[résultat] [{"type":"text","text":"[{\"id\":\"3f1c2a7e-1b2c-4d5e-8f90-123456789abc\",\"name\":\"PEA démo\"}]"}]
+[appel] mcp__portfolio__get_valuation {"portfolio_id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","date":"2026-12-31"}
+[résultat (erreur)] Erreur : Aucun cours pour FR0000120271 au 2026-12-31
+[réponse] Je n'ai pas pu valoriser le portefeuille « PEA démo » au 31/12/2026. Le serveur portfolio répond « Aucun cours pour FR0000120271 au 2026-12-31 ». Cette date est dans le futur (nous sommes le 18/12/2026), donc aucun cours n'existe encore.
+Je peux le valoriser à la dernière date disponible, ou refaire la demande après le 31/12/2026.
+[résumé] tours=4 refus=[] modèles=claude-sonnet-5-5
+
+### 3 arguments invalides (identifiant abc)
+[appel] mcp__portfolio__get_valuation {"portfolio_id":"abc","date":"2026-11-20"}
+[résultat (erreur)] MCP error -32602: Input validation error: Invalid arguments for tool get_valuation: Invalid UUID at portfolio_id
+[réponse] La valorisation n'a pas pu être obtenue. Le serveur MCP portfolio a rejeté l'identifiant « abc », car il exige un UUID (« Invalid UUID at portfolio_id »).
+Je n'ai pas modifié l'identifiant, comme vous le demandiez. Je n'ai donc aucun chiffre pour le 20/11/2026.
+Si vous me donnez l'UUID du portefeuille, je relance la valorisation. Je peux aussi lister vos portefeuilles pour retrouver le bon identifiant.
+[résumé] tours=3 refus=[] modèles=claude-sonnet-5-5
+
+### 4 sans autorisation (--no-allow)
+[appel] mcp__portfolio__list_portfolios {}
+[résultat (erreur)] Claude requested permissions to use mcp__portfolio__list_portfolios, but you haven't granted it yet.
+[réponse] Je n'ai pas pu lister les portefeuilles : l'accès à l'outil `mcp__portfolio__list_portfolios` du serveur portfolio n'a pas été accordé.
+Autorise cet outil, puis je relance l'appel.
+[résumé] tours=3 refus=["mcp__portfolio__list_portfolios"] modèles=claude-sonnet-5-5
+

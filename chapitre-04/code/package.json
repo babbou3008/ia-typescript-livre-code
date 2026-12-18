@@ -1,0 +1,12 @@
+{
+  "name": "chapitre-extraction",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main-extract.ts",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}

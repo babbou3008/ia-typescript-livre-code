@@ -1,0 +1,10 @@
+18/12/2026 ; claude 2.1.333 (Claude Code) ; modèle non indiqué par claude -p ; commandes : printf 'Explique le TWR.\nEt le MWR ?\nexit\n' | ENGINE=subscription node chat.ts, puis, relancé : printf 'Rappelle-moi ma première question.\nexit\n' | ENGINE=subscription node chat.ts
+(0 message(s) retrouvé(s))
+> Explique le TWR.
+Le TWR (Time-Weighted Return, ou rendement pondéré par le temps) mesure la performance d'un portefeuille en neutralisant l'effet des apports et retraits de capitaux, en enchaînant géométriquement les rendements de chaque sous-période : TWR = (1+r₁)×(1+r₂)×…×(1+rₙ) − 1. Il sert à comparer équitablement des gérants entre eux ou à un indice, car il reflète uniquement les décisions d'investissement et non le calendrier des flux de l'investisseur (contrairement au MWR/TRI).
+> Et le MWR ?
+Le MWR (Money-Weighted Return, ou rendement pondéré par les flux) correspond au taux de rendement interne (TRI) qui actualise tous les apports et retraits pour que la valeur actuelle nette des flux soit égale à la valeur finale du portefeuille. Contrairement au TWR, il tient compte du montant et du moment des flux, donc il mesure la performance réellement vécue par l'investisseur, y compris l'effet de ses choix de timing.
+--- relance
+(4 message(s) retrouvé(s))
+> Rappelle-moi ma première question.
+Ta première question était : « Explique le TWR. » Tu as ensuite demandé des précisions sur le MWR.

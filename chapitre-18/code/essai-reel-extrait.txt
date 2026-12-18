@@ -1,0 +1,10 @@
+# 18/12/2026 | extrait de essai-reel-analyse.txt (coupé, non brut) | claude 2.1.333, claude-sonnet-5-5
+55 appels, 0 erreurs de format, 39 réponses distinctes jugées
+3. Moyennes par version (première passe, 12 cas)
+  v1: fidélité 4,33, pertinence 4,42, clarté 4,83 (12 cas)
+  v2: fidélité 5,00, pertinence 4,83, clarté 5,00 (12 cas)
+  v3: fidélité 3,50, pertinence 3,58, clarté 4,33 (12 cas)
+  écart type moyen des notes d'une même réponse : 0,05 (sur 24 séries)
+  notes identiques à chaque passage : 22/24
+  v2 : acceptée
+  v3 : REFUSÉE

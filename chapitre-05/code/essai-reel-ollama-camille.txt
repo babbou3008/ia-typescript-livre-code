@@ -1,0 +1,20 @@
+18/12/2026 ; Ollama 0.40.22, modèle mistral ; commande : ENGINE=ollama node camille.ts (lancement 1/2)
+> Je m'appelle Camille et j'ai un PEA.
+ Bonjour Camille, votre PEA est un outil d'épargne-retraite favorisant l'investissement dans des entreprises françaises. Les bénéfices fiscaux associés peuvent être intéressants.
+> Explique le TWR en une phrase.
+ Le TWR (Taux de rendement annuelisé) est un indicateur financier qui mesure la performance d'un investissement en fonction du temps.
+> Comment je m'appelle ?
+ Tu m'appelles Camille.
+
+En quoi je peux te pouvoir aider en matière de finance ?
+exit=0
+
+18/12/2026 ; Ollama 0.40.22, modèle mistral ; commande : ENGINE=ollama node camille.ts (lancement 2/2)
+> Je m'appelle Camille et j'ai un PEA.
+ Bonjour Camille, un PEA, ou Plan d'épargne en actions, est un produit financier permettant de réinvestir ses gains fiscaux dans des actions de sociétés cotées en bourse. Il est soumis à des règles spécifiques et il est important de consulter un professionnel de l'assurance-vie pour avoir des informations plus précises.
+> Explique le TWR en une phrase.
+ Le TWR (Taux de rendement moyen) est le pourcentage annuel moyen de retour sur investissement d'un produit financier au cours d'une période définie.
+> Comment je m'appelle ?
+ Vous n'avez pas spécifié votre nom.
+exit=0
+

@@ -1,0 +1,30 @@
+18/12/2026 ; Ollama 0.40.22, modèle mistral ; commande : ENGINE=ollama node main-call.ts (lancement 1/2)
+{
+  term: 'le TWR',
+  answer: "Le TWR (Time Weighted Return) est un indicateur de performance financière qui mesure les performances d'un portefeuille ou d'une entreprise, en prenant en compte les revenus et les pertes réalisés tout au long d'un certain temps, en se concentrant sur le temps passé dans chaque investissement, plutôt que sur le montant investi.",
+  known: true,
+  withinLimit: false
+}
+{
+  term: 'le zorglub fiscal',
+  answer: "Zorglub fiscal n'est pas un terme connu en finance. Il pourrait s'agir d'un mot inventé, ou d'un jeu de mots sans signification réelle.",
+  known: true,
+  withinLimit: true
+}
+exit=0
+
+18/12/2026 ; Ollama 0.40.22, modèle mistral ; commande : ENGINE=ollama node main-call.ts (lancement 2/2)
+{
+  term: 'le TWR',
+  answer: "Le TWR (Time Weighted Return) est une mesure de performance des portefeuilles d'investissements qui prend en compte les gains et les pertes cumulés sur une période donnée, en considérant le poids temporel des gains ou des pertes (c'est-à-dire les gains ou les pertes enregistrés au cours de chaque jour de la période considérée).",
+  known: true,
+  withinLimit: false
+}
+{
+  term: 'le zorglub fiscal',
+  answer: "Le zorglub fiscal est inconnu en matière de finance. Il semble être une référence humoristique ou fictive, étant donné qu'il n'est pas un terme courant ou officiel dans le langage financier.",
+  known: true,
+  withinLimit: false
+}
+exit=0
+

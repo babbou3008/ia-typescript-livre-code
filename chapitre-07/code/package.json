@@ -1,0 +1,14 @@
+{
+  "name": "chapitre-agent-outils",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main-agent.ts",
+    "errors": "node main-errors.ts",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "zod": "^4.6.7"
+  }
+}

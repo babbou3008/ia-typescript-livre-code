@@ -1,0 +1,7 @@
+# 18/12/2026 | claude 2.1.333 (Claude Code) | modèle claude-sonnet-5-5 | node main-real-files.ts (3 appels séquentiels, outil Read seul, dossier jetable)
+PDF, réponse présente | 8901 ms | tours 2 | erreur false | refus d'autorisation 0
+  -> Les frais de gestion annuels s'élèvent à 0,80 % de l'encours (page 2).
+PDF, réponse absente | 9521 ms | tours 2 | erreur false | refus d'autorisation 0
+  -> Le document ne donne aucun rendement annuel du fonds : la page 1 présente l'objectif et la devise, la page 2 les frais (gestion annuels de 0,80 %), et la page 3 les risques (indicateur 5 sur 7).
+image (tableau PNG) | 13726 ms | tours 2 | erreur false | refus d'autorisation 0
+  -> La classe B a des frais annuels de 1,35 % et un indicateur de risque de 4 sur 7.

@@ -1,0 +1,16 @@
+18/12/2026 ; claude 2.1.333 (Claude Code) ; modèle non indiqué ; commande : ENGINE=subscription node main-conversation.ts (fenêtre de 5 messages)
+> Explique le TWR.
+  -> le modèle reçoit 1 message(s), 79 caractères
+Le TWR (Time-Weighted Return, ou rendement pondéré par le temps) mesure la performance d'un portefeuille en neutralisant l'effet des apports et retraits de capitaux, en enchaînant géométriquement les rendements de chaque sous-période : TWR = (1+r₁)×(1+r₂)×…×(1+rₙ) − 1. Il sert à comparer la performance du gestionnaire à un indice de référence, car il ne dépend pas du moment ni du montant des flux décidés par l'investisseur (contrairement au MWR/TRI).
+> Et le MWR ?
+  -> le modèle reçoit 3 message(s), 544 caractères
+Le MWR (Money-Weighted Return, ou rendement pondéré par les flux) correspond au taux de rendement interne (TRI) du portefeuille : c'est le taux qui actualise tous les apports et retraits ainsi que la valeur finale pour que leur valeur actuelle nette soit nulle. Il reflète donc la performance réellement vécue par l'investisseur, en tenant compte du moment et du montant de ses flux, ce qui le rend adapté pour évaluer ses propres décisions de timing plutôt que le talent du gestionnaire.
+> Lequel juge le gérant ?
+  -> le modèle reçoit 5 message(s), 1055 caractères
+C'est le TWR qui juge le gérant : il neutralise les flux de capitaux (que le gérant ne contrôle généralement pas) et isole ainsi la qualité de ses décisions d'investissement, ce qui permet de le comparer à un indice ou à d'autres gérants. Le MWR, lui, évalue plutôt l'investisseur et le résultat qu'il a réellement obtenu, sauf si le gérant contrôle lui-même le timing des flux (ex. capital-investissement), auquel cas le MWR/TRI est pertinent.
+> Et pour mon épargne ?
+  -> le modèle reçoit 5 message(s), 1050 caractères
+Pour ton épargne personnelle, le **MWR** est le plus pertinent : il tient compte de tes versements et retraits réels, donc de ce que ton argent a vraiment rapporté. Le **TWR** reste utile pour comparer la performance de tes supports (fonds, ETF) à un indice, indépendamment de tes choix de timing.
+> Résume en un mot.
+  -> le modèle reçoit 5 message(s), 865 caractères
+**MWR**

@@ -1,0 +1,10 @@
+{
+  "name": "annexe-aide-memoire",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "zod": "^4.6.7"
+  }
+}

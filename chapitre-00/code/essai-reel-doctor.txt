@@ -1,0 +1,7 @@
+# 18/12/2026 ; 2.1.333 (Claude Code) ; modèle : par défaut de l'abonnement (non précisé par le programme) ; commande : ENGINE=subscription node doctor.ts
+Node 26.13.1 : ok
+Moteur choisi (variable ENGINE) : subscription
+Abonnement (claude) : 2.1.333 (Claude Code)
+API : clé absente, SDK non installé
+Ollama : joignable, modèles : nomic-embed-text:latest, mistral:latest
+# durée totale : 1 s

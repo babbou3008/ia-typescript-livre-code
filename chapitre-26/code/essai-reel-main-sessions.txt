@@ -1,0 +1,23 @@
+2026-12-18 | claude 2.1.333 (Claude Code) | modèle : défaut de l'abonnement, non relevé | ENGINE=subscription node main-sessions.ts
+[session 1] préférences vues par le modèle : aucune
+tour 1 : Résultat de list_portfolios : [{"id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","name":"PEA démo"}]
+[validation] remember_preference : percent_decimals = 1, d'après « retiens que je veux les pourcentages avec une seule décimale » -> oui
+tour 2 : Résultat de remember_preference : "enregistré : percent_decimals"
+tour 3 : Résultat de get_valuation : {"date":"2026-11-20","total_eur":"10747.00","cash_eur":"1000.00","lines":…
+tour 4 : réponse
+Valorisation de votre PEA démo au 20/11/2026 :
+
+- Valeur totale (titres + trésorerie) : 10 747,00 €
+- Trésorerie : 1 000,00 €
+- FR0000120271 : 100 titres à 61,42 € = 6 142,00 €
+- FR0000131104 : 50 titres à 72,10 € = 3 605,00 €
+
+Votre préférence est enregistrée : les pourcentages seront affichés avec une seule décimale.
+
+--- session 2 ---
+[session 2] préférences vues par le modèle : percent_decimals : 1
+tour 1 : Résultat de list_portfolios : [{"id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","name":"PEA démo"}]
+tour 2 : Erreur : from : Invalid input: expected string, received undefined ; to : Invalid input: expected str…
+tour 3 : Résultat de get_performance : {"from":"2026-11-16","to":"2026-11-20","days":5,"twr":"0.025091","bench…
+tour 4 : réponse
+Du 16 au 20 novembre 2026 (5 jours), votre PEA démo a réalisé une performance (TWR, versements neutralisés) de +2,5 %, contre +1,0 % pour l'indice de référence. Le max drawdown sur la période est de -2,3 %.

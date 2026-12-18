@@ -1,0 +1,10 @@
+# 18/12/2026 | claude 2.1.333 (Claude Code) | modèle claude-sonnet-5-5 | ENGINE=subscription node main-real.ts (extrait : essais 2, 3 et strict omis, voir essai-reel-main-real.txt)
+--- tool lenient #1
+Réponse : 120 titres FR0000120271 valent 7 370,40 (120 × 61,42).
+agent 21109 ms questionChars=40
+  llm 6456 ms in~112 out~17
+  get_price 0 ms isin=FR0000120271 result="61.42"
+  llm 5384 ms in~136 out~16
+  multiply 2 ms a=120 b=61.42 result="7370.4"
+  llm 9256 ms in~160 out~21
+Résumé : {"modelCalls":3,"toolCalls":2,"errors":0,"inTokens":408,"outTokens":54,"ms":21109}

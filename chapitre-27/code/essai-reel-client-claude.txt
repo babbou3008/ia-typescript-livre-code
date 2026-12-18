@@ -1,0 +1,52 @@
+2026-12-18 | claude 2.1.333 (Claude Code) | modèle : claude-sonnet-5-5 (d'après modelUsage) | serveur : claude mcp add --scope local portfolio -- node stdio.ts ; client : node essai-claude.ts "<question>" [--no-allow], sortie reformatée par ce script (flux stream-json de claude -p)
+
+### 1 valorisation
+[appel] ToolSearch {"query":"portfolio","max_results":20}
+[résultat] [{"type":"tool_reference","tool_name":"mcp__portfolio__get_allocation"},{"type":"tool_reference","tool_name":"mcp__portfolio__get_performance"},{"type":"tool_re…
+[appel] mcp__portfolio__list_portfolios {}
+[résultat] [{"type":"text","text":"[{\"id\":\"3f1c2a7e-1b2c-4d5e-8f90-123456789abc\",\"name\":\"PEA démo\"}]"}]
+[appel] mcp__portfolio__get_valuation {"portfolio_id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","date":"2026-11-20"}
+[résultat] [{"type":"text","text":"{\"date\":\"2026-11-20\",\"total_eur\":\"10747.00\",\"cash_eur\":\"1000.00\",\"lines\":[{\"isin\":\"FR0000120271\",\"quantity\":\"100\",…
+[réponse] Au 20/11/2026, le portefeuille « PEA démo » vaut **10 747,00 €**.
+Il se compose de 6 142,00 € pour 100 titres FR0000120271 à 61,42 €, de 3 605,00 € pour 50 titres FR0000131104 à 72,10 € et de 1 000,00 € de trésorerie.
+[résumé] tours=4 refus=[] modèles=claude-sonnet-5-5
+
+### 2 erreur métier (date sans cours)
+[appel] ToolSearch {"query":"portfolio","max_results":20}
+[résultat] [{"type":"tool_reference","tool_name":"mcp__portfolio__get_allocation"},{"type":"tool_reference","tool_name":"mcp__portfolio__get_performance"},{"type":"tool_re…
+[appel] mcp__portfolio__list_portfolios {}
+[résultat] [{"type":"text","text":"[{\"id\":\"3f1c2a7e-1b2c-4d5e-8f90-123456789abc\",\"name\":\"PEA démo\"}]"}]
+[appel] mcp__portfolio__get_valuation {"portfolio_id":"3f1c2a7e-1b2c-4d5e-8f90-123456789abc","date":"2026-12-31"}
+[résultat (erreur)] Erreur : Aucun cours pour FR0000120271 au 2026-12-31
+[réponse] Je n'ai pas pu valoriser le portefeuille « PEA démo » au 31/12/2026. Le serveur portfolio répond « Aucun cours pour FR0000120271 au 2026-12-31 ». Cette date est dans le futur (nous sommes le 18/12/2026), donc aucun cours n'existe encore.
+Je peux le valoriser à la dernière date disponible, ou refaire la demande après le 31/12/2026.
+[résumé] tours=4 refus=[] modèles=claude-sonnet-5-5
+
+### 3 arguments invalides (identifiant abc)
+[appel] ToolSearch {"query":"portfolio","max_results":10}
+[résultat] [{"type":"tool_reference","tool_name":"mcp__portfolio__get_allocation"},{"type":"tool_reference","tool_name":"mcp__portfolio__get_performance"},{"type":"tool_re…
+[appel] mcp__portfolio__get_valuation {"portfolio_id":"abc","date":"2026-11-20"}
+[résultat (erreur)] MCP error -32602: Input validation error: Invalid arguments for tool get_valuation: Invalid UUID at portfolio_id
+[réponse] La valorisation n'a pas pu être obtenue. Le serveur MCP portfolio a rejeté l'identifiant « abc », car il exige un UUID (« Invalid UUID at portfolio_id »).
+Je n'ai pas modifié l'identifiant, comme vous le demandiez. Je n'ai donc aucun chiffre pour le 20/11/2026.
+Si vous me donnez l'UUID du portefeuille, je relance la valorisation. Je peux aussi lister vos portefeuilles pour retrouver le bon identifiant.
+[résumé] tours=3 refus=[] modèles=claude-sonnet-5-5
+
+### 4 sans autorisation (--no-allow)
+[appel] ToolSearch {"query":"portfolio list portfolios","max_results":10}
+[résultat] [{"type":"tool_reference","tool_name":"mcp__portfolio__list_portfolios"},{"type":"tool_reference","tool_name":"mcp__portfolio__get_allocation"},{"type":"tool_re…
+[appel] mcp__portfolio__list_portfolios {}
+[résultat (erreur)] Claude requested permissions to use mcp__portfolio__list_portfolios, but you haven't granted it yet.
+[réponse] Je n'ai pas pu lister les portefeuilles : l'accès à l'outil `mcp__portfolio__list_portfolios` du serveur portfolio n'a pas été accordé.
+Autorise cet outil, puis je relance l'appel.
+[résumé] tours=3 refus=["mcp__portfolio__list_portfolios"] modèles=claude-sonnet-5-5
+
+### 5 ressource
+[appel] ToolSearch {"query":"portfolio resource glossary","max_results":10}
+[résultat] [{"type":"tool_reference","tool_name":"mcp__portfolio__get_allocation"},{"type":"tool_reference","tool_name":"mcp__portfolio__get_performance"},{"type":"tool_re…
+[appel] ReadMcpResourceTool {"server":"portfolio","uri":"portfolio://glossary"}
+[résultat] {"contents":[{"uri":"portfolio://glossary","text":"TWR : produit des (1 + r_i) - 1 par sous-période ; versements et retraits neutralisés.\nMax drawdown : plus f…
+[réponse] Le glossaire définit deux termes :
+- **TWR** (rendement pondéré par le temps) : on multiplie les (1 + r_i) de chaque sous-période puis on retire 1. Les versements et retraits n'ont donc pas d'effet sur le résultat.
+- **Max drawdown** : la plus forte baisse mesurée depuis un plus haut, exprimée comme une fraction négative.
+[résumé] tours=3 refus=[] modèles=claude-sonnet-5-5

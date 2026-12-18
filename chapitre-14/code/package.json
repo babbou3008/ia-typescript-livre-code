@@ -1,0 +1,18 @@
+{
+  "name": "chapitre-14-mcp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "client": "node main-client.ts",
+    "http": "node main-http.ts",
+    "check": "node check-types.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  }
+}

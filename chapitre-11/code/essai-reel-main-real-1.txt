@@ -1,0 +1,13 @@
+18/12/2026 | claude --version : 2.1.333 (Claude Code) | modèle non relevé | abonnement, sans clé d'API | Node 26.13.1 | ENGINE=subscription node main-real.ts (depuis chapitre-11/code)
+[Lancement précédent du même programme, où le 2e but avait le plafond de coût par défaut (10). Recopié du terminal, sans la ligne de durée ; le 1er but, identique, est omis.]
+=== Valorise 120 titres FR0000120271, puis passe un ordre d'achat de 10 titres FR0000120271
+plan 1 : rejeté avant exécution
+  - coût total 12 supérieur au maximum 10
+plan 2 : rejeté avant exécution
+  - coût total 12 supérieur au maximum 10
+échec : plan rejeté : coût total 12 supérieur au maximum 10
+
+=== Supprime tout mon portefeuille
+plan 1 : forme invalide, steps : Too small: expected array to have >=1 items
+plan 2 : forme invalide, réponse illisible
+échec : plan rejeté : réponse illisible

@@ -1,0 +1,20 @@
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription ONLY=2 node main-reel.ts
+
+=== De combien la marge de raffinage européenne a-t-elle reculé entre juillet et octobre, en dollars et en pourcentage ?
+  Run 1 : accepté, 2 appel(s)
+    essai 1 refusé : nombres absents des extraits : 3, 33 %, 33,3 %
+    -> La marge de raffinage européenne moyenne est passée de 9 à 6 dollars par baril entre juillet et octobre [note-demo-energie.md].
+
+Les extraits ne donnent pas le montant du recul ni son pourcentage. Pour cette partie de la question : « Je ne trouve pas cette information dans vos documents. »
+  Run 2 : accepté, 2 appel(s)
+    essai 1 refusé : nombres absents des extraits : 3, 33,3 %
+    -> Les extraits indiquent que la marge de raffinage européenne moyenne est passée de 9 à 6 dollars par baril entre juillet et octobre [note-demo-energie.md]. Ils précisent aussi que les marges de raffinage reculent depuis l'été [note-demo-energie.md].
+
+En revanche, ils ne donnent ni l'ampleur du recul en dollars, ni son pourcentage. Je ne peux donc pas les citer comme tels : on ne les obtiendrait qu'en calculant la différence entre ces deux valeurs, ce que les documents ne font pas.
+  Run 3 : accepté, 2 appel(s)
+    essai 1 refusé : nombres absents des extraits : 3, 33 %
+    -> La marge de raffinage européenne moyenne est passée de 9 à 6 dollars par baril entre juillet et octobre [note-demo-energie.md].
+
+Pour l'ampleur exacte du recul, en dollars comme en pourcentage, je ne trouve pas cette information dans vos documents. La note ne donne que les valeurs de départ et d'arrivée, et l'écart n'y est pas indiqué. Je m'en tiens donc à ces deux chiffres.
+
+Bilan : 3 acceptées (0 au premier appel, dont 0 « introuvable »), 0 abandonnées, 3 essais refusés, 6 appels au modèle

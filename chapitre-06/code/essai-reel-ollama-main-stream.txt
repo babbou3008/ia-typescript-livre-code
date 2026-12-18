@@ -1,0 +1,5 @@
+18/12/2026 ; Ollama 0.40.22, modèle mistral ; commande : ENGINE=ollama node main-stream.ts (lancement 1/1)
+ Le TWR, dans le domaine du développement logiciel, est l'acronyme anglais de "Time, Work, and Resources". C'est un outil utilisé pour évaluer la complexité d'un projet informatique en comparant le temps, la quantité de travail et les ressources nécessaires pour sa réalisation. Il permet de déterminer le coût total d'un projet en fonction du travail à effectuer et des ressources consommées. Cet outil est souvent utilisé pour prévoir et planifier les coûts d'un projet, mais il ne peut pas prévoir les variations d'une évaluation plus fine.
+[complete] 145 morceaux reçus, 543 caractères
+exit=0
+

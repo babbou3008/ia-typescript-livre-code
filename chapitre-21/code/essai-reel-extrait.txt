@@ -1,0 +1,4 @@
+# 18/12/2026 | claude 2.1.333 (Claude Code) | modèle claude-sonnet-5-5 | ENGINE=subscription node main-real.ts (4 appels séquentiels, route B ; réponses brutes coupées à 700 caractères) (extrait : 1 essai sur 4)
+information absente | 8955 ms
+  réponse brute : {"answer":"Le document ne indique pas le rendement annuel du fonds. Il précise seulement l'objectif (suivre le marché des grandes valeurs françaises), les frais (gestion 0,80 %, entrée 2,00 % maximum, pas de frais de sortie) et les risques (capital non garanti, indicateur de risque 5 sur 7).","page":1,"quote":"Objectif : suivre le marché des grandes valeurs françaises."}
+  contrôle du code : {"ok":false,"reason":"chiffre(s) de la réponse absent(s) de la citation : 0,8, 2, 5, 7"}

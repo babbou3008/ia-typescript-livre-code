@@ -1,0 +1,9 @@
+{
+  "name": "chapitre-modele-fonction",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node fake.ts",
+    "test": "node --test"
+  }
+}

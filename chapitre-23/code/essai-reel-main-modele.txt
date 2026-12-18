@@ -1,0 +1,16 @@
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription node main-modele.ts
+Valeurs quotidiennes (le versement du jour est reçu en début de journée ; la valeur est celle de fin de journée) :
+2026-11-16 : valeur en fin de journée 9500.00 EUR, versement du jour 9500.00 EUR
+2026-11-17 : valeur en fin de journée 9655.00 EUR, versement du jour 0.00 EUR
+2026-11-18 : valeur en fin de journée 10405.00 EUR, versement du jour 1000.00 EUR
+2026-11-19 : valeur en fin de journée 10770.00 EUR, versement du jour 0.00 EUR
+2026-11-20 : valeur en fin de journée 10747.00 EUR, versement du jour 0.00 EUR
+Quel est le TWR de la période ?
+
+Valeur calculée par le code : 2.51 %
+
+Essai 1 (16.6 s) : Le TWR de la période est de **2,51 %**.
+Essai 2 (15.2 s) : Le TWR de la période est de **2,51 %**.
+Essai 3 (15.1 s) : Le TWR de la période est de **2,51 %**.
+Essai 4 (17.6 s) : Le TWR de la période est de **2,51 %**. Chaque jour, le versement est ajouté à la valeur de la veille avant de calculer le rendement. Les rendements quotidiens se chaînent ensuite : 0 % le 16, +1,63 % le 17, −2,35 % le 18, +3,51 % le 19 et −0,21 % le 20.
+Essai 5 (18.5 s) : Le TWR de la période est de **2,51 %**.

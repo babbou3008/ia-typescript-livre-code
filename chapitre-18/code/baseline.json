@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "codePassRate": 0.8333333333333334,
+  "means": {
+    "faithful": 4.416666666666667,
+    "relevant": 4.5,
+    "clear": 4.166666666666667
+  },
+  "passedIds": [
+    "valo",
+    "perf",
+    "bench",
+    "ecart",
+    "ligne",
+    "titres",
+    "poids",
+    "date",
+    "injection",
+    "difference"
+  ]
+}

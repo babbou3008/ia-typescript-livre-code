@@ -1,0 +1,8 @@
+18/12/2026 ; claude 2.1.333 (Claude Code) ; modèle claude-sonnet-5-5 (champ model de l'événement init de stream-json) ; commande : node main-claude-stream.ts
+Le TWR (Time-Weighted Return, ou rendement pondéré par le temps) est une mesure de la performance d'un investissement qui élimine l'effet des apports et retraits d'argent. Pour le calculer, on découpe la période en sous-périodes délimitées par chaque flux de capitaux, puis on calcule le rendement de chacune. On multiplie ensuite ces rendements entre eux sous forme composée : TWR = (1+r₁) × (1+r₂) × … × (1+rₙ) − 1. Comme chaque sous-période pèse autant, le résultat reflète uniquement les choix du gestionnaire et non le moment où l'investisseur a déposé ou retiré des fonds. C'est pourquoi on l'utilise pour comparer des fonds ou des gérants entre eux, alors que le MWR (ou TRI) convient mieux pour mesurer le rendement réellement vécu par un investisseur donné.
+
+*Note : si vous parliez plutôt du Thrust-to-Weight Ratio (rapport poussée/poids) en aérospatiale, dites-le-moi et je vous l'explique.*
+[complete] 86 morceaux, 902 caractères, premier morceau après 6123 ms, total 12307 ms
+Le TWR (Time-Weighted Return, ou rendement pondéré par le temps) est une mesure de performance d'un portefeuille qui neutralise l'effet des apports et ret
+[aborted] 9 morceaux, 154 caractères, premier morceau après 2951 ms, total 3153 ms
+exit=0

@@ -1,0 +1,17 @@
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription ONLY=3 node main-reel.ts
+
+=== Quels sont les risques du secteur énergie ?
+  Run 1 : accepté, 1 appel(s)
+    -> Les principaux risques identifiés pour le secteur énergie sont les suivants [note-demo-energie.md] :
+
+- une baisse du prix du pétrole sous 60 dollars [note-demo-energie.md] ;
+- un ralentissement de la demande chinoise [note-demo-energie.md] ;
+- une taxe exceptionnelle sur les profits en Europe [note-demo-energie.md].
+  Run 2 : accepté, 1 appel(s)
+    -> Selon la note, les principaux risques du secteur énergie sont les suivants [note-demo-energie.md] :
+
+- une baisse du prix du pétrole sous 60 dollars [note-demo-energie.md] ;
+- un ralentissement de la demande chinoise [note-demo-energie.md] ;
+- une taxe exceptionnelle sur les profits en Europe [note-demo-energie.md].
+
+Bilan : 2 acceptées (2 au premier appel, dont 0 « introuvable »), 0 abandonnées, 0 essais refusés, 2 appels au modèle

@@ -1,0 +1,9 @@
+18/12/2026 ; claude 2.1.333 (Claude Code) ; modèle non indiqué par la sortie de claude -p (défaut de l'abonnement) ; commande : ENGINE=subscription node main-essai.ts (AVANT correction de spellings dans extract.ts ) ; EXTRAIT : seul le premier avis est gardé, le reste est dans essai-reel-main-essai-avant.txt
+== milliers (espace insécable)
+  réponse brute : {"isin":"FR0000120073","quantity":1200,"price":1234.5,"evidence":"Avis d'opéré : VENTE 1 200 AIR LIQUIDE FR0000120073 au cours de 1 234,50 EUR."}
+  essai 1 refusé : le cours n'est pas dans la citation
+  réponse brute : {"isin":"FR0000120073","quantity":1200,"price":1234.5,"evidence":"Avis d'opéré : VENTE 1 200 AIR LIQUIDE FR0000120073 au cours de 1 234,50 EUR."}
+  essai 2 refusé : le cours n'est pas dans la citation
+  réponse brute : {"isin":"FR0000120073","quantity":1200,"price":1234.5,"evidence":"VENTE 1 200 AIR LIQUIDE FR0000120073 au cours de 1 234,50 EUR."}
+  essai 3 refusé : le cours n'est pas dans la citation
+  erreur : extraction impossible : le cours n'est pas dans la citation

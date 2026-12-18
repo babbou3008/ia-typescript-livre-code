@@ -1,0 +1,25 @@
+18/12/2026 ; claude 2.1.333 (Claude Code) ; modèle non indiqué par la sortie de claude -p (défaut de l'abonnement) ; commande : ENGINE=subscription node main-essai.ts (APRÈS correction de spellings, voir texte)
+== milliers (espace insécable)
+  réponse brute : {"isin":"FR0000120073","quantity":1200,"price":1234.5,"evidence":"Avis d'opéré : VENTE 1 200 AIR LIQUIDE FR0000120073 au cours de 1 234,50 EUR."}
+{
+  isin: 'FR0000120073',
+  quantity: 1200,
+  price: 1234.5,
+  evidence: "Avis d'opéré : VENTE 1 200 AIR LIQUIDE FR0000120073 au cours de 1 234,50 EUR."
+}
+== deux ordres
+  réponse brute : {"isin":"FR0000120628","quantity":50,"price":33.1,"evidence":"Nous avons exécuté deux ordres : ACHAT 50 AXA FR0000120628 au cours de 33,10 EUR, puis VENTE 20 SANOFI FR0000120578 au cours de 91,80 EUR."}
+{
+  isin: 'FR0000120628',
+  quantity: 50,
+  price: 33.1,
+  evidence: 'Nous avons exécuté deux ordres : ACHAT 50 AXA FR0000120628 au cours de 33,10 EUR, puis VENTE 20 SANOFI FR0000120578 au cours de 91,80 EUR.'
+}
+== ISIN absent
+  réponse brute : {"isin":"FR0000120271","quantity":120,"price":61.42,"evidence":"Nous avons exécuté votre ordre : ACHAT 120 TOTALENERGIES au cours de 61,42 EUR."}
+  essai 1 refusé : l'ISIN n'est pas dans la citation
+  réponse brute : Je ne peux pas renvoyer de JSON conforme : l'avis ne contient aucun ISIN. Il mentionne seulement « TOTALENERGIES », la quantité 120 et le cours 61,42 EUR. L'ISIN FR0000120271 de ma réponse précédente venait de ma connaissance du titre, pas de l'avis, et je n'aurais pas dû le présenter comme extrait. Comme « evidence » doit citer une phrase contenant l'ISIN, aucune valeur ne peut satisfaire le schéma sans inventer une donnée. Deux options : - Fournir un avis contenant l'ISIN, et je l'extrais aussitôt. - Assouplir le schéma (ISIN optionnel ou nullable, ou « evidence » sans l'ISIN), et je renvoie alors `quantity` = 120 et `price` = 61.42 avec la phrase d'origine.
+  essai 2 refusé : JSON illisible
+  réponse brute : {"error":"ISIN absent de l'avis : seuls TOTALENERGIES, la quantité 120 et le cours 61,42 EUR y figurent. Aucun objet conforme au schéma n'est possible sans inventer l'ISIN.","quantity":120,"price":61.42,"evidence":"Nous avons exécuté votre ordre : ACHAT 120 TOTALENERGIES au cours de 61,42 EUR."}
+  essai 3 refusé : isin : Invalid input: expected string, received undefined
+  erreur : extraction impossible : isin : Invalid input: expected string, received undefined

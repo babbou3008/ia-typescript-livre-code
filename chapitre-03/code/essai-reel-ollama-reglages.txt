@@ -1,0 +1,11 @@
+18/12/2026 ; Ollama 0.40.22, modèle mistral ; commande : curl /api/chat (stream false), réglages indiqués avant chaque réponse ; sorties JSON réduites à done_reason et au texte
+--- num_predict 5
+length |  TWR, ou T
+--- temperature 0, seed 1
+stop |  Le TWR (Three-Way Relay) est un relais électrique à trois voies qui permet de transférer une charge entre trois circuits électriques sans interruption.
+--- temperature 0, seed 1
+stop |  Le TWR (Three-Way Relay) est un relais électrique à trois voies qui permet de transférer une charge entre trois circuits électriques sans interruption.
+--- temperature 1.5, seed 1
+stop |  TWR (Twitter) est un service en ligne permettant de publier de courts messages ou microblogs publics appelés tweets.
+--- temperature 1.5, seed 2
+stop |  Le TWR (TWR, pour Tweet Wall Raw) est une application qui permet d'afficher en continu tous les tweets sur un mur en direct.

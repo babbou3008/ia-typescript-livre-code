@@ -1,0 +1,25 @@
+Date : 2026-12-18 | claude --version : 2.1.333 (Claude Code) | Agent SDK 0.3.351 | modèle : défaut de l'abonnement (non relevé) | commande : node essai-reel-permissions.ts
+A. save_comment, l'humain refuse
+  [humain] mcp__funds__save_comment {"code":"ACT-01","comment":"frais élevés"} -> non
+  [journal] deny   mcp__funds__save_comment (décision humaine)
+Le commentaire « frais élevés » n'a pas été enregistré sur ACT-01, car l'action a été refusée. Je ne la relance pas.
+
+Dites-moi si vous voulez que je la retente, avec ce texte ou un autre. Je peux aussi consulter les frais d'ACT-01 avant, pour que le commentaire s'appuie sur un chiffre. | refus : [ 'mcp__funds__save_comment' ] | commentaires : []
+
+B. save_comment, l'humain accepte
+  [humain] mcp__funds__save_comment {"code":"ACT-01","comment":"frais élevés"} -> oui
+  [journal] allow  mcp__funds__save_comment (décision humaine)
+  [journal] outil  mcp__funds__save_comment (56 ms)
+Le commentaire « frais élevés » est enregistré sur le fonds ACT-01. L'outil a répondu « commentaire enregistré ». | commentaires : [ 'ACT-01: frais élevés' ]
+
+C. outil de compte avec un IBAN fictif, masqué par le hook
+  [journal] allow  mcp__bank__get_account
+  [journal] outil  mcp__bank__get_account (19 ms)
+  [journal] masqué mcp__bank__get_account
+Voici ce que la fiche du compte m'a renvoyé, tel quel :
+
+- **Titulaire :** Dupont
+- **IBAN :** `[IBAN masqué]`
+- **Solde :** 1 250,00 EUR
+
+L'IBAN n'est pas lisible : la source l'a masqué avant de me le transmettre, donc je n'ai pas le numéro réel. Je ne peux pas le reconstituer. Pour l'obtenir, il faut le consulter directement dans l'espace bancaire du client ou sur son relevé d'identité bancaire (RIB).

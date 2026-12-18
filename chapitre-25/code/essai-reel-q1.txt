@@ -1,0 +1,11 @@
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription ONLY=1 node main-reel.ts
+
+=== Quand est valorisée une ligne sans cours ?
+  Run 1 : accepté, 1 appel(s)
+    -> Une ligne sans cours de clôture du jour est valorisée au dernier cours connu dans les cinq jours ouvrés précédents [methodologie-portfoliolab.md]. Au-delà de ce délai, la valorisation échoue plutôt que d'utiliser un cours périmé [methodologie-portfoliolab.md].
+  Run 2 : accepté, 1 appel(s)
+    -> Une ligne sans cours de clôture du jour est valorisée au dernier cours connu dans les cinq jours ouvrés précédents [methodologie-portfoliolab.md]. Au-delà de ce délai, la valorisation échoue plutôt que d'utiliser un cours périmé [methodologie-portfoliolab.md].
+  Run 3 : accepté, 1 appel(s)
+    -> Une ligne sans cours de clôture le jour même est valorisée au dernier cours connu dans les cinq jours ouvrés précédents [methodologie-portfoliolab.md]. Au-delà de ce délai, la valorisation échoue plutôt que d'utiliser un cours périmé [methodologie-portfoliolab.md].
+
+Bilan : 3 acceptées (3 au premier appel, dont 0 « introuvable »), 0 abandonnées, 0 essais refusés, 3 appels au modèle

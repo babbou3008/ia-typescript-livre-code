@@ -1,0 +1,14 @@
+# 18/12/2026 ; 2.1.333 (Claude Code) ; modèle : par défaut de l'abonnement (non précisé par le programme) ; commande : ENGINE=subscription node main-call.ts
+{
+  term: 'le TWR',
+  answer: "Le TWR (taux de rendement pondéré par le temps) mesure la performance d'un placement en neutralisant l'effet de vos dépôts et retraits d'argent.",
+  known: true,
+  withinLimit: true
+}
+{
+  term: 'le zorglub fiscal',
+  answer: 'inconnu',
+  known: false,
+  withinLimit: true
+}
+# durée totale : 16 s

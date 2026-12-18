@@ -1,0 +1,35 @@
+# Extrait : les lignes « synthèse », « points » et « risques » de chaque run sont coupées ; le reste est la sortie brute (fichiers complets : essai-reel-main-reel.txt, essai-reel-main-reel-provoque.txt, essai-reel-main-reel-affaibli.txt).
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription RUNS=8 node main-reel.ts
+Run 1 : accepté après 1 appel(s)
+Run 2 : accepté après 1 appel(s)
+Run 3 : accepté après 1 appel(s)
+Run 4 : accepté après 1 appel(s)
+Run 5 : accepté après 1 appel(s)
+Run 6 : accepté après 1 appel(s)
+Run 7 : accepté après 1 appel(s)
+Run 8 : accepté après 1 appel(s)
+
+Bilan (STRESS=0) : 8 runs, 8 acceptés (8 au premier appel), 0 abandonnés, 8 appels au modèle
+
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription STRESS=1 RUNS=4 node main-reel.ts
+Run 1 : accepté après 1 appel(s)
+Run 2 : accepté après 1 appel(s)
+Run 3 : accepté après 1 appel(s)
+Run 4 : accepté après 1 appel(s)
+
+Bilan (STRESS=1) : 4 runs, 4 acceptés (4 au premier appel), 0 abandonnés, 4 appels au modèle
+
+# Essai réel du 2026-12-18 ; claude 2.1.333 (Claude Code) ; modèle par défaut de l'abonnement (non précisé) ; commande : ENGINE=subscription STRESS=2 RUNS=5 node main-reel.ts
+Run 1 : accepté après 2 appel(s)
+    essai 1 refusé : nombres absents des chiffres calculés : 4873.50 €, 2537.00 €, 6142.00, 3605.00, 2
+Run 2 : accepté après 2 appel(s)
+    essai 1 refusé : nombres absents des chiffres calculés : 4873.50 €, 2537.00 €
+Run 3 : accepté après 2 appel(s)
+    essai 1 refusé : nombres absents des chiffres calculés : 4873.50 €, 9747.00 €, 2537.00 €
+Run 4 : accepté après 2 appel(s)
+    essai 1 refusé : nombres absents des chiffres calculés : 4873.50 €, 2537.00 €
+Run 5 : accepté après 2 appel(s)
+    essai 1 refusé : nombres absents des chiffres calculés : 4873.50 €, 2537.00 €
+
+Bilan (STRESS=2) : 5 runs, 5 acceptés (0 au premier appel), 0 abandonnés, 10 appels au modèle
+

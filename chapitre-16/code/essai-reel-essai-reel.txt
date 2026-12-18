@@ -1,0 +1,33 @@
+Date : 2026-12-18 | claude --version : 2.1.333 (Claude Code) | modèle : défaut de l'abonnement (non relevé) | commande : ENGINE=subscription node essai-reel.ts
+(Raccourci : le texte de commentaire des requêtes 2 à 9 est retiré ; toutes ont la même forme que les requêtes 1 et 10, les lignes de durée et d'origine sont intactes.)
+== Partie 1 : dix requêtes avec le vrai modèle
+requête 1 : model, 1 réponse(s), 15036 ms
+  Entre le 16/11/2026 et le 20/11/2026, le portefeuille est passé de 9 500,00 € à 9 747,00 €, soit une performance de 2,60 %. Il surperforme l'indice de référence (1,50 %) avec un écart de 1,10 %.
+requête 2 : model, 1 réponse(s), 7605 ms
+requête 3 : model, 1 réponse(s), 8658 ms
+requête 4 : model, 1 réponse(s), 7057 ms
+requête 5 : model, 1 réponse(s), 6950 ms
+requête 6 : model, 1 réponse(s), 8558 ms
+requête 7 : model, 1 réponse(s), 9637 ms
+requête 8 : model, 1 réponse(s), 7020 ms
+requête 9 : model, 1 réponse(s), 8198 ms
+requête 10 : model, 1 réponse(s), 8471 ms
+  Entre le 16/11/2026 et le 20/11/2026, le portefeuille est passé de 9 500,00 € à 9 747,00 €, soit une performance de 2,60 %. Il surperforme ainsi l'indice de référence, qui affiche 1,50 %, avec un écart de 1,10 %.
+
+requêtes                      : 10
+réussies du premier coup      : 10 (100 %)
+texte écrit par le code       : 0 (0 %)
+réessais de service           : 0
+appels au modèle de secours   : 0
+réponses refusées             : truncated 0, unreadable 0, schema 0, ungrounded 0
+réponses examinées / requête  : 1,00
+durée médiane / p95 / max     : 8198 ms / 15036 ms / 15036 ms
+
+== Partie 2 : connexion refusée (dossier de configuration Claude vide, donc non connecté)
+origine : code, raison : service indisponible : claude a répondu par une erreur : Not logged in · Please run /login
+  Au 20/11/2026, le portefeuille vaut 9 747,00 €. Sur la période, sa performance est de 2,60 % contre 1,50 % pour l'indice.
+
+== Partie 3 : temps limite de 1 500 ms, un seul réessai
+  service : temps limite de 1500 ms dépassé ; nouvel essai 1 dans 258 ms
+origine : code, raison : service indisponible : temps limite de 1500 ms dépassé
+  Au 20/11/2026, le portefeuille vaut 9 747,00 €. Sur la période, sa performance est de 2,60 % contre 1,50 % pour l'indice.
