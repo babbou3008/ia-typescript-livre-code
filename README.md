@@ -1,7 +1,8 @@
 # Code du livre « Construire des applications IA avec TypeScript »
 
 Ce dépôt contient le code de chaque chapitre du livre (dossiers `chapitre-NN/code/` et `annexe-X/code/`), avec ses tests.
-Le texte du livre n'est pas dans ce dépôt. Dépôt : https://github.com/babbou3008/ia-typescript-livre-code
+Le texte du livre n'est pas dans ce dépôt : il est disponible en ebook Kindle sur Amazon.fr, https://www.amazon.fr/dp/B0HWR5PMVM
+Dépôt : https://github.com/babbou3008/ia-typescript-livre-code
 
 ## Pour commencer
 
